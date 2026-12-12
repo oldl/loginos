@@ -1,4 +1,4 @@
-# LoginOS
+# 404Club
 
 An editorial playbook about modern authentication, login UX, passkeys, signup, recovery, CSAM/itsme and identity trust — built to help product, UX, security and architecture teams align on login decisions.
 
