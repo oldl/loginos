@@ -1,9 +1,9 @@
 {
-  "name": "loginos",
+  "name": "404club",
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "LoginOS — an editorial playbook about modern authentication, login UX, passkeys and identity trust.",
+  "description": "404Club — an editorial playbook about modern authentication, login UX, passkeys and identity trust.",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",

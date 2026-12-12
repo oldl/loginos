@@ -9,7 +9,7 @@ import ADRCard from '../../components/ADRCard.astro';
 const items = (await getCollection('decisions')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<BaseLayout title="Decision Log" description="Architecture-decision-record style log of the authentication decisions behind LoginOS's recommendations.">
+<BaseLayout title="Decision Log" description="Architecture-decision-record style log of the authentication decisions behind 404Club's recommendations.">
   <Header />
   <section class="mx-auto max-w-content px-6 py-16 lg:px-8 lg:py-20">
     <SectionHeader
